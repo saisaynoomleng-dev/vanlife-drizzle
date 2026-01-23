@@ -1,3 +1,5 @@
+import { VanTable } from '@/db/schema';
+
 export type VanProps = {
   name: string;
   pricePerDay: number;
@@ -18,4 +20,14 @@ export type CTAprops = {
   className?: string;
   children: React.ReactNode;
   url: string;
+};
+
+export type VanCardProps = typeof VanTable.$inferSelect & {
+  className?: string;
+};
+
+export type VanTypeProps = {
+  type: 'SIMPLE' | 'RUGGED' | 'LUXURY';
+  children: React.ReactNode;
+  className?: string;
 };
