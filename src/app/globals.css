@@ -166,3 +166,7 @@
     @apply text-pretty;
   }
 }
+
+@utility home-hero-bg {
+  @apply bg-[url(/home-hero.png)] bg-no-repeat bg-cover;
+}
