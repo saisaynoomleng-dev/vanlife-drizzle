@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import './globals.css';
 import { inter } from '@/lib/font';
 import { ClerkProvider } from '@clerk/nextjs';
+import Header from '@/components/Header';
 
 export const metadata: Metadata = {
   title: {
@@ -19,7 +20,10 @@ export default function RootLayout({
   return (
     <ClerkProvider>
       <html lang="en">
-        <body className={`${inter.variable} antialiased`}>{children}</body>
+        <body className={`${inter.variable} antialiased`}>
+          <Header />
+          {children}
+        </body>
       </html>
     </ClerkProvider>
   );
