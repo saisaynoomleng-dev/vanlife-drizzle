@@ -1,0 +1,1 @@
+ALTER TABLE "vans" ADD CONSTRAINT "vans_name_unique" UNIQUE("name");

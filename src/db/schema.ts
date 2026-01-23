@@ -53,7 +53,7 @@ export const AddressTable = t.pgTable('addresses', {
 
 export const VanTable = t.pgTable('vans', {
   id: t.uuid('id').primaryKey().defaultRandom(),
-  name: t.varchar('name', { length: 255 }).notNull(),
+  name: t.varchar('name', { length: 255 }).notNull().unique(),
   pricePerDay: t.integer('price_per_day').notNull(),
   body: t.text('body').notNull(),
   imageURL: t.text('image_url').notNull().default('https://placehold.co/400'),
